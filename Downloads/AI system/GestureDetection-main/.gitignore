@@ -52,14 +52,14 @@ ENV/
 Thumbs.db
 
 # Model files and large artifacts
-model/*.h5
-*.h5
+# model/*.h5
+# *.h5
 
 # Ignore dataset directories (if large)
-asl/asl_alphabet_train/
-asl/asl_alphabet_test/
-hand_gestures/
-isl/
+# asl/asl_alphabet_train/
+# asl/asl_alphabet_test/
+# hand_gestures/
+# isl/
 
 # Environment files
 .env
