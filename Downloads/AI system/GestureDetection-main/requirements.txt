@@ -1,0 +1,9 @@
+flask
+flask-cors
+pyttsx3
+opencv-python
+tensorflow
+mediapipe
+Pillow
+numpy
+joblib

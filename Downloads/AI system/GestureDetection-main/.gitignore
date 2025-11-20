@@ -1,0 +1,81 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Jupyter notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Model files and large artifacts
+model/*.h5
+*.h5
+
+# Ignore dataset directories (if large)
+asl/asl_alphabet_train/
+asl/asl_alphabet_test/
+hand_gestures/
+isl/
+
+# Environment files
+.env
+
+# Other
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Temp
+tmp/
+temp/
+
+# Secrets
+*.pem
+*.key
+
